@@ -23,6 +23,14 @@ test('página de recursos mantém título, descrição e Open Graph alinhados', 
   assert.match(serviceHtml, /property="og:description" content="A DS Despachante orienta sobre defesa prévia e recurso de multa/);
 });
 
+test('página de transferência explica requisitos e aponta para o Detran-SP', () => {
+  const transfer = readFileSync('.next/server/app/servicos/transferencia-de-veiculo.html', 'utf8');
+  assert.match(transfer, /Transferência de veículo no Guarujá/);
+  assert.match(transfer, /Transferência Digital de Veículos/);
+  assert.match(transfer, /art\. 233 do CTB prevê 30 dias/);
+  assert.match(transfer, /servicos\.sp\.gov\.br\/fcarta\/859FFA63-4EEB-472A-843B-F9595D5AAA32/);
+});
+
 test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e ligações internas', () => {
   const readService = (slug) => readFileSync(`.next/server/app/servicos/${slug}.html`, 'utf8');
   const breathalyzer = readService('recurso-de-bafometro');

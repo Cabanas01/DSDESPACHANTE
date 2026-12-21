@@ -103,3 +103,10 @@ Tentativas de login/push iniciadas pelo Git Credential Manager ficaram presas se
 - Página `recurso-de-bafometro` revisada com base no CTB e na Resolução CONTRAN nº 1.031/2026, em vigor desde agosto de 2026; removida a referência à Resolução nº 432/2013 revogada.
 - Conteúdo explica o escopo da avaliação administrativa, documentos, enquadramento e prazos, sem garantir resultado. Nenhuma alteração foi feita em cursos, preços ou checkouts.
 - Implementação na branch `codex/seo-bafometro-atualizacao-contran`, commit `009f329`; integração em `main` pendente de PR e CI.
+
+## SEO local — transferência de veículo (2026-12-21)
+
+- [x] Reforçar a orientação comercial com débitos/restrições, TDV, documentos, vistoria e prazo legal, sem apresentar a DS como órgão público nem prometer prazo/resultado.
+- [x] Vincular os passos ao serviço oficial do Detran-SP e cobrir o texto renderizado em teste.
+- [x] Confirmar preservação dos 28 cursos e checkouts; typecheck e build aprovados; testes 23/23.
+- Integração proposta na branch `codex/seo-transferencia-guaruja`; PR e CI ainda pendentes.

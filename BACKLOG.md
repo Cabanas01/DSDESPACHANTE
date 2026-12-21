@@ -69,3 +69,9 @@
 - [x] Atualizar referência e conteúdo da página de recurso de bafômetro à Resolução CONTRAN nº 1.031/2026.
 - [x] Preservar cursos, valores, inscrições e checkouts.
 - [x] Validar typecheck, build e testes automatizados antes da integração.
+
+## SEO local — transferência veicular (2026-12-21)
+
+- [x] Expandir a página de transferência com requisitos atuais, rotas TDV/regular, documentos e prazo legal aplicável.
+- [x] Validar a referência Detran-SP atualizada em 24/11/2026 e CTB, art. 233.
+- [x] Preservar cursos, preços, inscrições e checkouts; rodar typecheck, build e testes automatizados.

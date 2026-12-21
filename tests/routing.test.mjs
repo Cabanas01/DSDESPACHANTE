@@ -51,16 +51,22 @@ test('expõe SEO básico para a estrutura institucional', () => {
   assert.match(read('src/app/layout.tsx'), /metadataBase/);
   assert.match(read('src/app/page.tsx'), /canonical/);
   assert.match(read('src/app/cursos/page.tsx'), /canonical/);
-  assert.equal(fs.existsSync(path.join(root, 'public/sitemap.xml')), true);
+  assert.equal(fs.existsSync(path.join(root, 'src/app/sitemap.ts')), true);
+  assert.equal(fs.existsSync(path.join(root, 'public/sitemap.xml')), false);
   assert.equal(fs.existsSync(path.join(root, 'public/robots.txt')), true);
 });
 
-test('inclui todos os detalhes de curso no sitemap', () => {
+test('inclui serviços e todos os cursos cadastrados no sitemap gerado', () => {
   const courseIds = [...read('src/lib/courses.ts').matchAll(/id: "([^"]+)"/g)].map((match) => match[1]);
-  const sitemap = read('public/sitemap.xml');
+  const serviceSlugs = [...read('src/lib/services.ts').matchAll(/slug: "([^"]+)"/g)].map((match) => match[1]);
+  const sitemap = read('.next/server/app/sitemap.xml.body');
   for (const id of courseIds) {
     assert.match(sitemap, new RegExp(`/cursos/${id}</loc>`));
   }
+  for (const slug of serviceSlugs) {
+    assert.match(sitemap, new RegExp(`/servicos/${slug}</loc>`));
+  }
+  assert.equal([...sitemap.matchAll(/<url>/g)].length, courseIds.length + serviceSlugs.length + 2);
 });
 
 test('retorna detalhes de curso ao catálogo preservado', () => {

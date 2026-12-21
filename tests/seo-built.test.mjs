@@ -5,10 +5,34 @@ import { readFileSync } from 'node:fs';
 const html = readFileSync('.next/server/app/index.html', 'utf8');
 
 test('home publicada no build tem título e URL canônica locais', () => {
-  assert.match(html, /<title>Despachante em Guarujá/);
+  assert.match(html, /<title>DS Despachante Guarujá \| Documentação Veicular e CNH<\/title>/);
   assert.match(html, /rel="canonical" href="https:\/\/dsdespachanteguaruja.com.br\/?"/);
   assert.match(html, /property="og:image"/);
-  assert.match(html, /name="description" content="DS Despachante em Guarujá/);
+  assert.match(html, /name="description" content="DS Despachante Guarujá:/);
+});
+
+test('página de recursos mantém título, descrição e Open Graph alinhados', () => {
+  const serviceHtml = readFileSync('.next/server/app/servicos/multas-e-recursos.html', 'utf8');
+  assert.match(serviceHtml, /<title>Recurso de multa e assessoria de trânsito no Guarujá \| DS Despachante<\/title>/);
+  assert.match(serviceHtml, /<h1[^>]*>Recurso de multa e assessoria de trânsito no Guarujá<\/h1>/);
+  assert.match(serviceHtml, /property="og:title" content="Recurso de multa e assessoria de trânsito no Guarujá \| DS Despachante"/);
+  assert.match(serviceHtml, /name="description" content="A DS Despachante orienta sobre defesa prévia e recurso de multa/);
+  assert.match(serviceHtml, /property="og:description" content="A DS Despachante orienta sobre defesa prévia e recurso de multa/);
+});
+
+test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e ligações internas', () => {
+  const readService = (slug) => readFileSync(`.next/server/app/servicos/${slug}.html`, 'utf8');
+  const breathalyzer = readService('recurso-de-bafometro');
+  assert.match(breathalyzer, /<title>Recurso de bafômetro e Lei Seca no Guarujá \| DS Despachante<\/title>/);
+  assert.match(breathalyzer, /recusa ao teste/);
+  assert.match(breathalyzer, /gov\.br\/transportes/);
+  assert.match(breathalyzer, /href="\/servicos\/multas-e-recursos"/);
+
+  const suspended = readService('cnh-suspensa');
+  const revoked = readService('cassacao-cnh');
+  assert.match(suspended, /<title>CNH suspensa: defesa administrativa no Guarujá \| DS Despachante<\/title>/);
+  assert.match(revoked, /<title>Cassação da CNH: orientação no Guarujá \| DS Despachante<\/title>/);
+  assert.notEqual(suspended, revoked);
 });
 
 test('JSON-LD renderizado identifica empresa, contato e endereço comercial', () => {

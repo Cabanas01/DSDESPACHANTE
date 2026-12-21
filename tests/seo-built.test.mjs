@@ -38,6 +38,15 @@ test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e liga�
   assert.notEqual(suspended, revoked);
 });
 
+test('página geral de CNH orienta a consulta oficial e liga às páginas específicas', () => {
+  const hub = readFileSync('.next/server/app/servicos/suspensao-e-cassacao.html', 'utf8');
+  assert.match(hub, /Suspensão e cassação da CNH: entenda os processos no Guarujá/);
+  assert.match(hub, /processo foi instaurado pelo Detran-SP/);
+  assert.match(hub, /servicos\.sp\.gov\.br\/fcarta\/FBD4C02D-F04E-4C81-BE82-4F7B69E33D1D/);
+  assert.match(hub, /href="\/servicos\/cnh-suspensa"/);
+  assert.match(hub, /href="\/servicos\/cassacao-cnh"/);
+});
+
 test('JSON-LD renderizado identifica empresa, contato e endereço comercial', () => {
   const scripts = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
   const business = scripts.map(match => JSON.parse(match[1])).find(data => data['@type'] === 'LocalBusiness');

@@ -84,3 +84,5 @@
 - [x] Confirmar a publicação da atualização de IPVA após merge (texto Gov.br/CNPJ, orientação de calendário variável e fonte oficial visíveis). Medir impressões/cliques pelo Search Console quando houver acesso.
 - [x] Expandir orientação de CRLV-e com canais oficiais, condição de pagamento confirmado e links internos para serviços relacionados; validar texto compilado.
 - [x] Confirmar em produção a atualização de CRLV-e, fonte oficial e links relacionados após o PR #10.
+- [x] Aprofundar a página de cassação com os fundamentos dos arts. 263 e 265 do CTB e o fluxo atual de defesa do Detran-SP.
+- [x] Manter a página distinta da suspensão, testar o conteúdo renderizado e preservar cursos e checkouts.

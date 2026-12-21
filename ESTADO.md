@@ -126,3 +126,6 @@ A página agora explica emissão digital, confirmação de débitos/pagamentos, 
 
 ## Defesa de CNH suspensa — 2026-12-21
 A página orienta a consultar processo, prazo e etapas no Detran-SP, e diferencia defesa inicial de recurso à JARI. Os prazos são atribuídos ao portal oficial e condicionados à notificação; sem promessa de resultado. A validação cobre conteúdo renderizado, tipos e testes antes do envio para `main`.
+
+## Defesa em processo de cassação — 2026-12-21
+A página explica a diferença entre cassação e suspensão, resume as hipóteses do art. 263 e o processo administrativo com defesa do art. 265, e encaminha aos passos e prazos indicados pelo Detran-SP. A redação não afirma que toda autuação causa cassação nem garante resultado.

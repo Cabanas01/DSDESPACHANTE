@@ -123,3 +123,6 @@ A página explica a consulta oficial de IPVA, multas, licenciamento e restriçõ
 
 ## Documentação e CRLV-e — 2026-12-21
 A página agora explica emissão digital, confirmação de débitos/pagamentos, canais oficiais e acesso para veículo de empresa; aponta ao Detran-SP e relaciona licenciamento, IPVA e transferência. PR #10 integrado em `main` no commit `f8879f3`; rota pública e conteúdo atualizado confirmados após a propagação.
+
+## Defesa de CNH suspensa — 2026-12-21
+A página orienta a consultar processo, prazo e etapas no Detran-SP, e diferencia defesa inicial de recurso à JARI. Os prazos são atribuídos ao portal oficial e condicionados à notificação; sem promessa de resultado. A validação cobre conteúdo renderizado, tipos e testes antes do envio para `main`.

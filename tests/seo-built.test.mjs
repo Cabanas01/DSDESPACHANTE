@@ -19,8 +19,16 @@ test('página de recursos mantém título, descrição e Open Graph alinhados', 
   assert.match(serviceHtml, /<title>Recurso de multa e assessoria de trânsito no Guarujá \| DS Despachante<\/title>/);
   assert.match(serviceHtml, /<h1[^>]*>Recurso de multa e assessoria de trânsito no Guarujá<\/h1>/);
   assert.match(serviceHtml, /property="og:title" content="Recurso de multa e assessoria de trânsito no Guarujá \| DS Despachante"/);
-  assert.match(serviceHtml, /name="description" content="A DS Despachante orienta sobre defesa prévia e recurso de multa/);
-  assert.match(serviceHtml, /property="og:description" content="A DS Despachante orienta sobre defesa prévia e recurso de multa/);
+  assert.match(serviceHtml, /name="description" content="A DS Despachante orienta sobre defesa prévia e recursos administrativos de multas de trânsito/);
+  assert.match(serviceHtml, /property="og:description" content="A DS Despachante orienta sobre defesa prévia e recursos administrativos de multas de trânsito/);
+  assert.match(serviceHtml, /<title>Recurso de multa e assessoria de trânsito no Guarujá \| DS Despachante<\/title>/);
+  assert.match(serviceHtml, /Notificação de Penalidade/);
+  assert.match(serviceHtml, /não é necessário pagar a multa nem ter apresentado Defesa Prévia/);
+  assert.match(serviceHtml, /recurso ao CETRAN/);
+  assert.match(serviceHtml, /prazo de 30 dias contado da publicação ou notificação da decisão da JARI/);
+  assert.match(serviceHtml, /não assegura resultado favorável/);
+  assert.match(serviceHtml, /servicos\.sp\.gov\.br\/fcarta\/D80D8FE0-0B98-43E5-8453-C89F09CB0E84/);
+  assert.match(serviceHtml, /href="\/servicos\/recurso-de-bafometro"/);
 });
 
 test('página de transferência explica requisitos e aponta para o Detran-SP', () => {

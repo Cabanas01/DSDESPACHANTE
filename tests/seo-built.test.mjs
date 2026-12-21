@@ -48,6 +48,19 @@ test('página de licenciamento explica condições do CRLV-e e aponta para o Det
   assert.match(licensing, /servicos\.sp\.gov\.br\/fcarta\/1DD2C9F8-815F-49D4-9D47-F09885256ECE/);
 });
 
+test('página de documentação explica acesso ao CRLV-e e liga a serviços relacionados', () => {
+  const crlv = readFileSync('.next/server/app/servicos/documentacao-e-crlv-e.html', 'utf8');
+  assert.match(crlv, /Documentação veicular e CRLV-e no Guarujá/);
+  assert.match(crlv, /documento digital de registro e licenciamento do veículo/);
+  assert.match(crlv, /Após a confirmação dos pagamentos exigidos/);
+  assert.match(crlv, /aplicativo CNH do Brasil/);
+  assert.match(crlv, /veículo estiver registrado em nome de empresa/);
+  assert.match(crlv, /impresso em papel A4/);
+  assert.match(crlv, /servicos\.sp\.gov\.br\/fcarta\/1DD2C9F8-815F-49D4-9D47-F09885256ECE/);
+  assert.match(crlv, /href="\/servicos\/licenciamento"/);
+  assert.match(crlv, /href="\/servicos\/ipva-e-debitos"/);
+});
+
 test('página de IPVA explica consulta de débitos e encaminha a fonte oficial', () => {
   const ipva = readFileSync('.next/server/app/servicos/ipva-e-debitos.html', 'utf8');
   assert.match(ipva, /Consulta de IPVA e débitos veiculares no Guarujá/);

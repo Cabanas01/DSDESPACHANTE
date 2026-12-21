@@ -62,3 +62,6 @@ Revisão mobile-first: o hero anterior cortava o carro atrás do texto no celula
 - Procedimento oficial do Detran-SP para transferir propriedade, atualizado em 24/11/2026, consultado em 21/12/2026: débitos/impedimentos, ATPV-e/CRV, laudo de vistoria, rotas digital e regular e acompanhamento.
 - Prazo legal: CTB, art. 233, para registro em 30 dias nas hipóteses do art. 123. A página ressalva que o interessado deve conferir datas e instruções do caso com o órgão responsável.
 - O texto não anuncia preço da DS, não afirma credenciamento ou prazo de atendimento da empresa, e não promete conclusão rápida. Dados de ranking permanecem sem medição do Search Console.
+
+
+2026-12-21 — Licenciamento: texto alinhado ao serviço oficial do Detran-SP e ao fluxo sujeito à situação do veículo e confirmação de pagamentos. Evitados valores, prazos específicos e garantias de resultado. Fonte: https://servicos.sp.gov.br/fcarta/1DD2C9F8-815F-49D4-9D47-F09885256ECE. Posicionamento e indexação efetiva não foram medidos nesta alteração.

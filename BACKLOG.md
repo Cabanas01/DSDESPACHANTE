@@ -75,3 +75,6 @@
 - [x] Expandir a página de transferência com requisitos atuais, rotas TDV/regular, documentos e prazo legal aplicável.
 - [x] Validar a referência Detran-SP atualizada em 24/11/2026 e CTB, art. 233.
 - [x] Preservar cursos, preços, inscrições e checkouts; rodar typecheck, build e testes automatizados.
+
+- [x] Expandir a orientação de licenciamento com requisitos atuais e fonte oficial do Detran-SP, sem fixar valores ou prometer liberação.
+- [ ] Confirmar a publicação da página após merge e acompanhar impressões/cliques pelo Search Console quando houver acesso.

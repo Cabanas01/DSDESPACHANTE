@@ -71,3 +71,5 @@ Revisão mobile-first: TypeScript, 16 testes e build de 35 páginas passaram. Pl
 2026-12-21 — CRLV-e: regressão no HTML compilado cobre canais oficiais, confirmação de pagamentos, uso por pessoa jurídica, impressão A4, fonte do Detran-SP e links internos. Typecheck, build e 26/26 testes aprovados; produção confirmou a versão do PR #10 após a propagação.
 
 2026-12-21 — auditoria pública: `node scripts/audit-indexability.mjs` verificou 41 URLs do sitemap sem erros HTTP, títulos e canonicals válidos, nem `noindex`. O verificador também confirmou em produção marcadores específicos atualizados para IPVA e CRLV-e.
+
+2026-12-21 — cassação da CNH: testes no HTML compilado cobrem os fundamentos dos arts. 263 e 265 do CTB, prazo por notificação, fluxo de defesa no Detran-SP e diferença em relação à suspensão.

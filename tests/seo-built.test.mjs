@@ -89,7 +89,12 @@ test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e liga�
   assert.match(suspended, /data-limite indicada/);
   assert.match(suspended, /apresentada por escrito/);
   assert.match(suspended, /servicos\.sp\.gov\.br\/fcarta\/9D0B9FCE-574B-4D4E-A38C-EB1BA36C7087/);
-  assert.match(revoked, /<title>Cassação da CNH: orientação no Guarujá \| DS Despachante<\/title>/);
+  assert.match(revoked, /<title>Cassação da CNH: defesa administrativa no Guarujá \| DS Despachante<\/title>/);
+  assert.match(revoked, /art\. 263 do Código de Trânsito Brasileiro/);
+  assert.match(revoked, /durante período de suspensão/);
+  assert.match(revoked, /art\. 265 do CTB/);
+  assert.match(revoked, /data-limite indicada na notificação/);
+  assert.match(revoked, /servicos\.sp\.gov\.br\/fcarta\/9D0B9FCE-574B-4D4E-A38C-EB1BA36C7087/);
   assert.notEqual(suspended, revoked);
 });
 

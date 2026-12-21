@@ -62,4 +62,6 @@ Revisão mobile-first: TypeScript, 16 testes e build de 35 páginas passaram. Pl
 | 2026-12-21 | Transferência veicular | `npm run typecheck`, `npm run build` e `node --test tests/*.test.mjs` aprovados; 23/23 testes. A rota renderizada tem requisitos TDV, referência ao art. 233 do CTB e link para o serviço oficial Detran-SP. `git diff --check` sem erros. |
 
 
-2026-12-21 — adicionada regressão ao HTML compilado de licenciamento para conteúdo anual, débitos, confirmação de pagamentos, CRLV-e e link oficial do Detran-SP. Execução do typecheck, build e suíte completa pendente nesta branch.
+2026-12-21 — licenciamento: typecheck, build, 24/24 testes e `git diff --check` aprovados; rota pública HTTP 200 contém o texto e URL do serviço oficial do Detran-SP.
+
+2026-12-21 — recursos de multas: cobertura adicionada ao HTML compilado para JARI, CETRAN, prazo legal indicado pelo Detran-SP, ausência de garantia de resultado e fonte oficial. Reexecução do typecheck, build e suíte completa pendente nesta branch.

@@ -77,4 +77,6 @@
 - [x] Preservar cursos, preços, inscrições e checkouts; rodar typecheck, build e testes automatizados.
 
 - [x] Expandir a orientação de licenciamento com requisitos atuais e fonte oficial do Detran-SP, sem fixar valores ou prometer liberação.
-- [ ] Confirmar a publicação da página após merge e acompanhar impressões/cliques pelo Search Console quando houver acesso.
+- [x] Confirmar publicação da página de licenciamento após merge (HTTP 200; conteúdo e fonte oficial presentes). Acompanhar impressões/cliques pelo Search Console quando houver acesso.
+- [x] Atualizar a página de recursos com as fases JARI/CETRAN e fonte oficial do Detran-SP; validar prazos, órgãos e ausência de garantias.
+- [ ] Confirmar a publicação da atualização de recursos após merge e medir impressões/cliques pelo Search Console quando houver acesso.

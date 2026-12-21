@@ -113,4 +113,7 @@ Tentativas de login/push iniciadas pelo Git Credential Manager ficaram presas se
 
 
 ## SEO de licenciamento — 2026-12-21
-A página de licenciamento explica o caráter anual do procedimento, a consulta de débitos e multas, a confirmação dos pagamentos antes do CRLV-e e direciona para o serviço oficial do Detran-SP. Não fixa preços ou prazos voláteis, nem promete emissão/liberação pela DS. Revisão em branch; merge e produção pendentes.
+A página de licenciamento explica o caráter anual do procedimento, a consulta de débitos e multas, a confirmação dos pagamentos antes do CRLV-e e direciona para o serviço oficial do Detran-SP. Não fixa preços ou prazos voláteis, nem promete emissão/liberação pela DS. Integrada na `main` pelo PR #7; rota pública verificada com HTTP 200 e conteúdo atualizado.
+
+## Recurso de multas — 2026-12-21
+A página descreve a sequência de notificação, recurso à JARI e eventual recurso ao CETRAN, diferencia o órgão autuador e remete ao serviço oficial do Detran-SP. Inclui prazo de 30 dias para o CETRAN conforme a página oficial e evita promessa de cancelamento. Typecheck, build, testes e publicação pendentes nesta branch.

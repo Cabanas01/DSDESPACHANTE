@@ -4,6 +4,7 @@ import { ArrowRight, BadgeCheck, GraduationCap, Instagram, MapPin, MessageCircle
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { Button } from "@/components/ui/button";
+import { WhatsAppLink } from "@/components/analytics/WhatsAppLink";
 import { BRAND, LINKS } from "@/lib/constants";
 import { SERVICES, serviceWhatsApp } from "@/lib/services";
 
@@ -22,7 +23,7 @@ export function InstitutionalHome() {
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/90">A DS orienta você em transferência, licenciamento, CNH, débitos e recursos, com atendimento direto em Santo Antônio.</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Button size="lg" asChild className="h-12 bg-secondary px-7 text-base font-bold text-secondary-foreground hover:bg-secondary/90">
-                <Link href={LINKS.INSTITUTIONAL_WHATSAPP} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 size-5" />Falar com a DS</Link>
+                <WhatsAppLink href={LINKS.INSTITUTIONAL_WHATSAPP} source="home_hero"><MessageCircle className="mr-2 size-5" />Falar com a DS</WhatsAppLink>
               </Button>
               <Button size="lg" variant="outline" asChild className="h-12 border-white/80 bg-transparent px-7 text-base font-bold text-white hover:bg-white hover:text-primary">
                 <Link href="#servicos">Conhecer serviços</Link>
@@ -57,7 +58,7 @@ export function InstitutionalHome() {
                 <Icon className="size-9 text-secondary" aria-hidden="true" />
                 <h3 className="mt-5 text-lg font-bold text-foreground">{title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{description}</p>
-                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2"><Link href={`/servicos/${slug}`} className="inline-flex min-h-11 items-center rounded-md px-1 text-sm font-bold text-primary underline-offset-4 hover:text-secondary-foreground hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Saiba mais <ArrowRight className="ml-1 size-4" /></Link><a href={serviceWhatsApp(title)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-bold text-primary underline-offset-4 hover:text-secondary-foreground hover:underline">WhatsApp</a></div>
+                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2"><Link href={`/servicos/${slug}`} className="inline-flex min-h-11 items-center rounded-md px-1 text-sm font-bold text-primary underline-offset-4 hover:text-secondary-foreground hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Saiba mais <ArrowRight className="ml-1 size-4" /></Link><WhatsAppLink href={serviceWhatsApp(title)} source="service_card" service={slug} className="inline-flex min-h-11 items-center text-sm font-bold text-primary underline-offset-4 hover:text-secondary-foreground hover:underline">WhatsApp</WhatsAppLink></div>
               </article>
             ))}
           </div>
@@ -85,7 +86,7 @@ export function InstitutionalHome() {
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Seu despachante em Guarujá, com orientação clara.</h2>
             <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">A DS Despachante Guarujá reúne atendimento para quem precisa organizar processos e documentos veiculares. O perfil público da empresa também destaca atuação como despachante credenciado, Direito & Trânsito e pós-graduação em Direito de Trânsito.</p>
             <div className="mt-7 grid gap-3 sm:grid-cols-2"><div className="flex gap-3 rounded-xl border border-border bg-white p-4"><BadgeCheck className="mt-0.5 size-5 shrink-0 text-secondary-foreground" /><div><p className="font-bold">Orientação direta</p><p className="mt-1 text-sm text-muted-foreground">Converse com a equipe antes de iniciar seu processo.</p></div></div><div className="flex gap-3 rounded-xl border border-border bg-white p-4"><ShieldCheck className="mt-0.5 size-5 shrink-0 text-secondary-foreground" /><div><p className="font-bold">Informação confiável</p><p className="mt-1 text-sm text-muted-foreground">Conteúdo organizado para facilitar sua decisão.</p></div></div></div>
-            <Button variant="outline" asChild className="mt-7 border-primary text-primary hover:bg-primary hover:text-white"><Link href={LINKS.INSTITUTIONAL_WHATSAPP} target="_blank" rel="noopener noreferrer">Conversar com a equipe</Link></Button>
+            <Button variant="outline" asChild className="mt-7 border-primary text-primary hover:bg-primary hover:text-white"><WhatsAppLink href={LINKS.INSTITUTIONAL_WHATSAPP} source="home_about">Conversar com a equipe</WhatsAppLink></Button>
           </div>
         </div>
       </section>
@@ -112,11 +113,11 @@ export function InstitutionalHome() {
       <section id="contato" className="scroll-mt-20 bg-stone-950 py-20 text-white">
         <div className="container mx-auto grid gap-8 px-4 lg:grid-cols-[1.25fr_.75fr] lg:items-center">
           <div><p className="text-sm font-bold uppercase tracking-[.16em] text-secondary">Despachante em Santo Antônio · Guarujá</p><h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Atendimento perto de você.</h2><p className="mt-4 max-w-xl text-white/75">A DS Despachante Guarujá atende na Alameda das Tulipas, 214, loja 1, no bairro Santo Antônio. Consulte a localização no mapa e fale pelo WhatsApp para confirmar os documentos e as etapas do seu atendimento.</p></div>
-          <div className="rounded-2xl border border-white/15 bg-white/5 p-6"><MessageCircle className="size-8 text-secondary" /><p className="mt-4 font-bold">WhatsApp e telefone</p><a className="mt-1 block text-lg text-white underline underline-offset-4" href={LINKS.INSTITUTIONAL_WHATSAPP} target="_blank" rel="noopener noreferrer">{BRAND.PHONE}</a><a className="mt-4 block text-sm text-white/80 underline underline-offset-4 hover:text-secondary" href={`mailto:${BRAND.EMAIL}`}>{BRAND.EMAIL}</a><a className="mt-5 inline-flex items-center font-bold text-secondary hover:text-white" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(BRAND.ADDRESS)}`} target="_blank" rel="noopener noreferrer"><MapPin className="mr-2 size-4" />{BRAND.ADDRESS}</a></div>
+          <div className="rounded-2xl border border-white/15 bg-white/5 p-6"><MessageCircle className="size-8 text-secondary" /><p className="mt-4 font-bold">WhatsApp e telefone</p><WhatsAppLink className="mt-1 block text-lg text-white underline underline-offset-4" href={LINKS.INSTITUTIONAL_WHATSAPP} source="home_contact">{BRAND.PHONE}</WhatsAppLink><a className="mt-4 block text-sm text-white/80 underline underline-offset-4 hover:text-secondary" href={`mailto:${BRAND.EMAIL}`}>{BRAND.EMAIL}</a><a className="mt-5 inline-flex items-center font-bold text-secondary hover:text-white" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(BRAND.ADDRESS)}`} target="_blank" rel="noopener noreferrer"><MapPin className="mr-2 size-4" />{BRAND.ADDRESS}</a></div>
         </div>
       </section>
       <Footer />
-      <Link href={LINKS.INSTITUTIONAL_WHATSAPP} target="_blank" rel="noopener noreferrer" aria-label="Falar com a DS no WhatsApp" className="fixed bottom-5 right-5 z-40 grid size-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:scale-105"><MessageCircle className="size-7" /></Link>
+      <WhatsAppLink href={LINKS.INSTITUTIONAL_WHATSAPP} source="floating_cta" aria-label="Falar com a DS no WhatsApp" className="fixed bottom-5 right-5 z-40 grid size-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:scale-105"><MessageCircle className="size-7" /></WhatsAppLink>
     </main>
   );
 }

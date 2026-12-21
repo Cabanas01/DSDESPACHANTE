@@ -95,6 +95,18 @@ test('separa a mensagem institucional do atendimento específico de cursos', () 
   assert.match(read('src/components/home/CTASection.tsx'), /LINKS\.WHATSAPP/);
 });
 
+test('mede cliques institucionais no WhatsApp sem incluir dados da conversa', () => {
+  const tracker = read('src/components/analytics/WhatsAppLink.tsx');
+  const home = read('src/components/institutional/InstitutionalHome.tsx');
+  const servicePage = read('src/app/servicos/[slug]/page.tsx');
+  assert.match(tracker, /track\("whatsapp_click", \{ source, service \}\)/);
+  assert.match(home, /source="service_card" service=\{slug\}/);
+  assert.match(home, /source="floating_cta"/);
+  assert.match(servicePage, /source="service_page_hero" service=\{service\.slug\}/);
+  assert.match(servicePage, /source="service_page_contact" service=\{service\.slug\}/);
+  assert.doesNotMatch(tracker, /message|phone|email|name/i);
+});
+
 test('não apresenta avatares de demonstração ou métricas não confirmadas nos cursos', () => {
   const hero = read('src/components/home/Hero.tsx');
   assert.doesNotMatch(hero, /picsum\.photos/);

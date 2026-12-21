@@ -31,6 +31,15 @@ test('página de transferência explica requisitos e aponta para o Detran-SP', (
   assert.match(transfer, /servicos\.sp\.gov\.br\/fcarta\/859FFA63-4EEB-472A-843B-F9595D5AAA32/);
 });
 
+test('página de licenciamento explica condições do CRLV-e e aponta para o Detran-SP', () => {
+  const licensing = readFileSync('.next/server/app/servicos/licenciamento.html', 'utf8');
+  assert.match(licensing, /licenciamento anual é necessário para que o veículo possa circular/);
+  assert.match(licensing, /débitos ou multas vinculados ao veículo/);
+  assert.match(licensing, /confirmação dos pagamentos exigidos/);
+  assert.match(licensing, /CRLV-e nos canais digitais oficiais/);
+  assert.match(licensing, /servicos\.sp\.gov\.br\/fcarta\/1DD2C9F8-815F-49D4-9D47-F09885256ECE/);
+});
+
 test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e ligações internas', () => {
   const readService = (slug) => readFileSync(`.next/server/app/servicos/${slug}.html`, 'utf8');
   const breathalyzer = readService('recurso-de-bafometro');

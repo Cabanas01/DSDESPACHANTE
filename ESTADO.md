@@ -110,3 +110,7 @@ Tentativas de login/push iniciadas pelo Git Credential Manager ficaram presas se
 - [x] Vincular os passos ao serviço oficial do Detran-SP e cobrir o texto renderizado em teste.
 - [x] Confirmar preservação dos 28 cursos e checkouts; typecheck e build aprovados; testes 23/23.
 - Integração proposta na branch `codex/seo-transferencia-guaruja`; PR e CI ainda pendentes.
+
+
+## SEO de licenciamento — 2026-12-21
+A página de licenciamento explica o caráter anual do procedimento, a consulta de débitos e multas, a confirmação dos pagamentos antes do CRLV-e e direciona para o serviço oficial do Detran-SP. Não fixa preços ou prazos voláteis, nem promete emissão/liberação pela DS. Revisão em branch; merge e produção pendentes.

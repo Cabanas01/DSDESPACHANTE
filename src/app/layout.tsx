@@ -4,15 +4,15 @@ import { Analytics } from '@vercel/analytics/react';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://dsdespachanteguaruja.com.br'),
-  title: 'DS Despachante Guarujá | Documentação veicular e cursos',
-  description: 'DS Despachante Guarujá: atendimento para documentação veicular e acesso à área de cursos de trânsito.',
+  title: 'Despachante em Guarujá | DS Despachante',
+  description: 'Despachante em Guarujá para documentação veicular, orientação de trânsito e cursos. Fale com a DS Despachante.',
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
     url: '/',
     siteName: 'DS Despachante Guarujá',
-    title: 'DS Despachante Guarujá | Documentação veicular e cursos',
-    description: 'Atendimento para documentação veicular e acesso à área de cursos de trânsito.',
+    title: 'Despachante em Guarujá | DS Despachante',
+    description: 'Despachante em Guarujá para documentação veicular, orientação de trânsito e cursos. Fale com a DS Despachante.',
   },
 };
 

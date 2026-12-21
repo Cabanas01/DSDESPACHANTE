@@ -66,4 +66,6 @@ Revisão mobile-first: TypeScript, 16 testes e build de 35 páginas passaram. Pl
 
 2026-12-21 — recursos de multas: typecheck, build e 24/24 testes aprovados; produção verificada no domínio público, com texto JARI/CETRAN e link do Detran-SP.
 
-2026-12-21 — IPVA: regressão no HTML compilado cobre situação do IPVA, multas, licenciamento, restrições, Gov.br, consulta de veículo em CNPJ, valores/calendário variáveis, fonte oficial e links relacionados. Typecheck, build e suíte completa pendentes nesta branch.
+2026-12-21 — IPVA: regressão no HTML compilado cobre situação do IPVA, multas, licenciamento, restrições, Gov.br, consulta de veículo em CNPJ, valores/calendário variáveis, fonte oficial e links relacionados. Typecheck, build e 25/25 testes aprovados antes do PR #9; merge em `main` confirmado. Verificação pública logo após o merge ainda exibiu texto anterior.
+
+2026-12-21 — CRLV-e: adicionada regressão do HTML compilado para canais oficiais, confirmação de pagamentos, uso por pessoa jurídica, impressão A4, fonte do Detran-SP e links internos. Verificação integral pendente.

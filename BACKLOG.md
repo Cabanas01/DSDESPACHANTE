@@ -82,3 +82,4 @@
 - [x] Confirmar a publicação da atualização de recursos após o PR #8 (texto JARI/CETRAN e link oficial visíveis no domínio). Medir impressões/cliques pelo Search Console quando houver acesso.
 - [x] Expandir a orientação de IPVA com consulta oficial de débitos/restrições, acesso Gov.br e referência a calendário variável; sem publicar valores ou datas não confirmados.
 - [ ] Confirmar a publicação da atualização de IPVA após merge e medir impressões/cliques pelo Search Console quando houver acesso.
+- [x] Expandir orientação de CRLV-e com canais oficiais, condição de pagamento confirmado e links internos para serviços relacionados; validar texto compilado.

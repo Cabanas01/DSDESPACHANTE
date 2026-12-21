@@ -48,6 +48,19 @@ test('página de licenciamento explica condições do CRLV-e e aponta para o Det
   assert.match(licensing, /servicos\.sp\.gov\.br\/fcarta\/1DD2C9F8-815F-49D4-9D47-F09885256ECE/);
 });
 
+test('página de IPVA explica consulta de débitos e encaminha a fonte oficial', () => {
+  const ipva = readFileSync('.next/server/app/servicos/ipva-e-debitos.html', 'utf8');
+  assert.match(ipva, /Consulta de IPVA e débitos veiculares no Guarujá/);
+  assert.match(ipva, /situação do IPVA, multas, licenciamento e possíveis impedimentos/);
+  assert.match(ipva, /O acesso exige conta Gov\.br/);
+  assert.match(ipva, /registrado em nome de uma empresa/);
+  assert.match(ipva, /placa e pelo RENAVAM/);
+  assert.match(ipva, /calendário, valores e opções de pagamento do IPVA/);
+  assert.match(ipva, /servicos\.sp\.gov\.br\/fcarta\/D787374E-5730-497F-8D3C-B9BD6BE2F4F8/);
+  assert.match(ipva, /href="\/servicos\/licenciamento"/);
+  assert.match(ipva, /href="\/servicos\/transferencia-de-veiculo"/);
+});
+
 test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e ligações internas', () => {
   const readService = (slug) => readFileSync(`.next/server/app/servicos/${slug}.html`, 'utf8');
   const breathalyzer = readService('recurso-de-bafometro');

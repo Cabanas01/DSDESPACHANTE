@@ -64,4 +64,6 @@ Revisão mobile-first: TypeScript, 16 testes e build de 35 páginas passaram. Pl
 
 2026-12-21 — licenciamento: typecheck, build, 24/24 testes e `git diff --check` aprovados; rota pública HTTP 200 contém o texto e URL do serviço oficial do Detran-SP.
 
-2026-12-21 — recursos de multas: cobertura adicionada ao HTML compilado para JARI, CETRAN, prazo legal indicado pelo Detran-SP, ausência de garantia de resultado e fonte oficial. Reexecução do typecheck, build e suíte completa pendente nesta branch.
+2026-12-21 — recursos de multas: typecheck, build e 24/24 testes aprovados; produção verificada no domínio público, com texto JARI/CETRAN e link do Detran-SP.
+
+2026-12-21 — IPVA: regressão no HTML compilado cobre situação do IPVA, multas, licenciamento, restrições, Gov.br, consulta de veículo em CNPJ, valores/calendário variáveis, fonte oficial e links relacionados. Typecheck, build e suíte completa pendentes nesta branch.

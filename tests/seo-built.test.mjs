@@ -5,10 +5,13 @@ import { readFileSync } from 'node:fs';
 const html = readFileSync('.next/server/app/index.html', 'utf8');
 
 test('home publicada no build tem título e URL canônica locais', () => {
-  assert.match(html, /<title>DS Despachante Guarujá \| Documentação Veicular e CNH<\/title>/);
+  assert.match(html, /<title>Despachante em Guarujá \| DS Despachante<\/title>/);
   assert.match(html, /rel="canonical" href="https:\/\/dsdespachanteguaruja.com.br\/?"/);
   assert.match(html, /property="og:image"/);
-  assert.match(html, /name="description" content="DS Despachante Guarujá:/);
+  assert.match(html, /<h1[^>]*>Despachante em Guarujá\.<br\s*\/><span[^>]*>Documentação sem complicação\.<\/span><\/h1>/);
+  assert.match(html, /name="description" content="Despachante em Guarujá para transferência/);
+  assert.match(html, /property="og:title" content="Despachante em Guarujá \| DS Despachante"/);
+  assert.match(html, /property="og:description" content="Despachante em Guarujá para transferência/);
 });
 
 test('página de recursos mantém título, descrição e Open Graph alinhados', () => {
@@ -44,7 +47,8 @@ test('JSON-LD renderizado identifica empresa, contato e endereço comercial', ()
   assert.equal(business.address.postalCode, '11432-250');
   assert.equal(business.telephone, '+5513991932590');
   assert.equal(business.taxID, '45.996.258/0002-09');
-  assert.equal(business.hasOfferCatalog.itemListElement.length, 8);
+  assert.equal(business.hasOfferCatalog.itemListElement.length, 11);
+  assert.ok(business.hasOfferCatalog.itemListElement.some(({ itemOffered }) => itemOffered.name === "Recurso de bafômetro e Lei Seca"));
   assert.equal(business.aggregateRating, undefined);
   assert.equal(business.openingHours, undefined);
   assert.match(html, /Santo Antônio/);

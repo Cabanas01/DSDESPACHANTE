@@ -1,24 +1,25 @@
 import { InstitutionalHome } from "@/components/institutional/InstitutionalHome";
 import type { Metadata } from "next";
 import { BRAND, LINKS } from "@/lib/constants";
+import { SERVICES } from "@/lib/services";
 
 export const metadata: Metadata = {
-  title: "DS Despachante Guarujá | Documentação Veicular e CNH",
-  description: "DS Despachante Guarujá: documentação veicular, transferência, licenciamento, CRLV-e, renovação de CNH e recursos de multas. Atendimento em Santo Antônio.",
+  title: "Despachante em Guarujá | DS Despachante",
+  description: "Despachante em Guarujá para transferência, licenciamento, CRLV-e, CNH e recursos de multas. Atendimento da DS em Santo Antônio.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     url: "/",
     siteName: BRAND.PARENT,
-    title: "DS Despachante Guarujá | Documentação Veicular e CNH",
-    description: "Documentação veicular, transferência, licenciamento, CNH e recursos de multas em Santo Antônio, Guarujá.",
+    title: "Despachante em Guarujá | DS Despachante",
+    description: "Despachante em Guarujá para transferência, licenciamento, CRLV-e, CNH e recursos de multas. Atendimento da DS em Santo Antônio.",
     images: [{ url: "/image/hero-car-guaruja.png", alt: "DS Despachante Guarujá" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DS Despachante Guarujá | Documentação Veicular e CNH",
-    description: "Transferência, licenciamento, CRLV-e, CNH e recursos de multas em Santo Antônio, Guarujá.",
+    title: "Despachante em Guarujá | DS Despachante",
+    description: "Despachante em Guarujá para transferência, licenciamento, CRLV-e, CNH e recursos de multas. Atendimento da DS em Santo Antônio.",
     images: ["/image/hero-car-guaruja.png"],
   },
 };
@@ -50,8 +51,8 @@ const business = {
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Serviços de despachante em Guarujá",
-    itemListElement: ["Transferência de veículo", "Licenciamento", "IPVA e débitos", "Documentação e CRLV-e", "Renovação de CNH", "Multas e recursos", "Suspensão e cassação", "Indicação de condutor"].map(name => ({
-      "@type": "Offer", itemOffered: { "@type": "Service", name },
+    itemListElement: SERVICES.map(({ title }) => ({
+      "@type": "Offer", itemOffered: { "@type": "Service", name: title },
     })),
   },
 };

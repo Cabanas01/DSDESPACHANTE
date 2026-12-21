@@ -78,7 +78,10 @@ test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e liga�
   const readService = (slug) => readFileSync(`.next/server/app/servicos/${slug}.html`, 'utf8');
   const breathalyzer = readService('recurso-de-bafometro');
   assert.match(breathalyzer, /<title>Recurso de bafômetro e Lei Seca no Guarujá \| DS Despachante<\/title>/);
-  assert.match(breathalyzer, /art\. 165 ou 165-A do CTB/);
+  assert.match(breathalyzer, /art\. 165 do CTB trata de dirigir sob influência/);
+  assert.match(breathalyzer, /art\. 165-A trata da recusa/);
+  assert.match(breathalyzer, /caráter indicativo e, sozinho, não pode fundamentar a autuação/);
+  assert.match(breathalyzer, /A recusa é uma infração autônoma/);
   assert.match(breathalyzer, /Resolução CONTRAN nº 1\.031\/2026/);
   assert.match(breathalyzer, /resolucao10312026\.pdf/);
   assert.match(breathalyzer, /href="\/servicos\/multas-e-recursos"/);

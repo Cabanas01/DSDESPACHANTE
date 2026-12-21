@@ -129,3 +129,6 @@ A página orienta a consultar processo, prazo e etapas no Detran-SP, e diferenci
 
 ## Defesa em processo de cassação — 2026-12-21
 A página explica a diferença entre cassação e suspensão, resume as hipóteses do art. 263 e o processo administrativo com defesa do art. 265, e encaminha aos passos e prazos indicados pelo Detran-SP. A redação não afirma que toda autuação causa cassação nem garante resultado.
+
+## Recurso de bafômetro — revisão de conteúdo (2026-12-21)
+A página diferencia as infrações dos arts. 165 e 165-A, orienta a conferir auto/notificação, órgão, fase e prazo, e explica que o pré-teste não pode fundamentar sozinho a autuação segundo a Resolução CONTRAN nº 1.031/2026. Texto não presume nulidade nem promete resultado. Typecheck, build e 26/26 testes aprovados; aguarda PR e publicação.

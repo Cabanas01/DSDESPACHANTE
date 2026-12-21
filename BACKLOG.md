@@ -86,3 +86,5 @@
 - [x] Confirmar em produção a atualização de CRLV-e, fonte oficial e links relacionados após o PR #10.
 - [x] Aprofundar a página de cassação com os fundamentos dos arts. 263 e 265 do CTB e o fluxo atual de defesa do Detran-SP.
 - [x] Manter a página distinta da suspensão, testar o conteúdo renderizado e preservar cursos e checkouts.
+
+- [x] Diferenciar arts. 165 e 165-A e explicar, com ressalvas, o papel do pré-teste na Resolução CONTRAN nº 1.031/2026; cobrir no teste do HTML gerado.

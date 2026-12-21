@@ -71,3 +71,8 @@ Revisão mobile-first: o hero anterior cortava o carro atrás do texto no celula
 2026-12-21 — IPVA e débitos: conteúdo fundamentado na consulta oficial de débitos/restrições do Detran-SP, atualizada em 07/12/2026. A página oficial informa consulta de IPVA, multas, licenciamento e restrições com Gov.br, inclusive procedimento para veículo de pessoa jurídica. Valores, calendário e pagamento são remetidos à Secretaria da Fazenda por serem variáveis. Fonte: https://servicos.sp.gov.br/fcarta/D787374E-5730-497F-8D3C-B9BD6BE2F4F8. Sem promessas de regularização ou métricas de busca não observadas.
 
 2026-12-21 — CRLV-e: conteúdo conferido no procedimento oficial do licenciamento, atualizado em 13/10/2026. O serviço informa emissão digital e acesso após confirmação de pagamentos exigidos; os canais incluem portal do Detran-SP e Senatran e, para pessoa física, aplicativo CNH do Brasil. A página não promete disponibilidade ou prazo sob controle da DS. Fonte: https://servicos.sp.gov.br/fcarta/1DD2C9F8-815F-49D4-9D47-F09885256ECE.
+
+## Auditoria editorial — recurso de bafômetro (revisão, 2026-12-21)
+- CTB compilado: arts. 165, 165-A e 277; Resolução CONTRAN nº 1.031/2026 verificada em fonte oficial. O texto diferencia a condução sob influência da recusa, descreve o pré-teste como indicativo e deixa claro que ele, isoladamente, não fundamenta autuação.
+- A página manda conferir os documentos, órgão, fase e prazo; não oferece tese universal de nulidade nem garante êxito. Fonte vinculada: Ministério dos Transportes, Resolução 1.031/2026.
+- Typecheck, build e 26/26 testes concluídos. Ainda não publicada; medição de ranking depende do Search Console.

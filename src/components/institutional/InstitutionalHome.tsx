@@ -30,7 +30,7 @@ export function InstitutionalHome() {
               </Button>
             </div>
             <div className="mt-10 grid max-w-xl grid-cols-2 gap-3 sm:grid-cols-3">
-              {[['10+', 'anos de experiência'], ['Credenciado', 'despachante de trânsito'], ['Online', 'cursos e atendimento']].map(([value, label]) => <div key={label} className="rounded-2xl border border-white/20 bg-black/20 p-4 backdrop-blur-sm"><p className="text-xl font-black text-secondary">{value}</p><p className="mt-1 text-xs leading-snug text-white/75">{label}</p></div>)}
+              {[['Guarujá', 'atendimento local'], ['Veicular', 'documentação e orientação'], ['Online', 'cursos e atendimento']].map(([value, label]) => <div key={label} className="rounded-2xl border border-white/20 bg-black/20 p-4 backdrop-blur-sm"><p className="text-xl font-black text-secondary">{value}</p><p className="mt-1 text-xs leading-snug text-white/75">{label}</p></div>)}
             </div>
           </div>
           <div className="relative mx-auto hidden w-full max-w-md lg:block">
@@ -84,7 +84,7 @@ export function InstitutionalHome() {
           <div>
             <p className="text-sm font-bold uppercase tracking-[.16em] text-secondary-foreground">Sobre a DS</p>
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Seu despachante em Guarujá, com orientação clara.</h2>
-            <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">A DS Despachante Guarujá reúne atendimento para quem precisa organizar processos e documentos veiculares. O perfil público da empresa também destaca atuação como despachante credenciado, Direito & Trânsito e pós-graduação em Direito de Trânsito.</p>
+            <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">A DS Despachante Guarujá atende quem precisa organizar processos e documentos veiculares, com atendimento em Santo Antônio e orientação sobre as etapas de cada serviço.</p>
             <div className="mt-7 grid gap-3 sm:grid-cols-2"><div className="flex gap-3 rounded-xl border border-border bg-white p-4"><BadgeCheck className="mt-0.5 size-5 shrink-0 text-secondary-foreground" /><div><p className="font-bold">Orientação direta</p><p className="mt-1 text-sm text-muted-foreground">Converse com a equipe antes de iniciar seu processo.</p></div></div><div className="flex gap-3 rounded-xl border border-border bg-white p-4"><ShieldCheck className="mt-0.5 size-5 shrink-0 text-secondary-foreground" /><div><p className="font-bold">Informação confiável</p><p className="mt-1 text-sm text-muted-foreground">Conteúdo organizado para facilitar sua decisão.</p></div></div></div>
             <Button variant="outline" asChild className="mt-7 border-primary text-primary hover:bg-primary hover:text-white"><WhatsAppLink href={LINKS.INSTITUTIONAL_WHATSAPP} source="home_about">Conversar com a equipe</WhatsAppLink></Button>
           </div>

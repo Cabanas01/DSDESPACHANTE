@@ -63,3 +63,9 @@
 
 - Horário de atendimento e telefone adicional, caso existam.
 - Serviços efetivamente oferecidos, além da lista inicial de referência.
+
+## SEO local — atualização normativa (2026-12-21)
+
+- [x] Atualizar referência e conteúdo da página de recurso de bafômetro à Resolução CONTRAN nº 1.031/2026.
+- [x] Preservar cursos, valores, inscrições e checkouts.
+- [x] Validar typecheck, build e testes automatizados antes da integração.

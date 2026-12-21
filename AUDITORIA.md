@@ -49,3 +49,10 @@ Revisão mobile-first: o hero anterior cortava o carro atrás do texto no celula
 - Cabeçalhos HTTP do domínio principal atual retornaram `Server: Vercel`, confirmando hospedagem ativa na Vercel. A publicação permanece bloqueada apenas pela autenticação na conta que detém o projeto.
 - Fluxo real de cursos validado em produção local: filtro de Atualização, detalhe `mopp-atualizacao`, CTAs Bludata/WhatsApp e retorno ao catálogo.
 - `npm run lint` ainda abre a configuração interativa legada do Next.js; o repositório não possui ESLint nem arquivo de regras. O comando não foi considerado aprovação de lint e sua migração exigirá uma dependência/configuração nova, fora do escopo da mudança institucional.
+
+## Auditoria editorial — 2026-12-21
+
+- Fonte normativa conferida no portal do Ministério dos Transportes: Resolução CONTRAN nº 1.031/2026, publicada em 18/08/2026; a listagem oficial marca a Resolução nº 432/2013 como revogada por ela.
+- A página informa análise individual e não promete cancelamento, êxito ou prazo fixo. Conteúdo segue orientação Google de conteúdo útil para pessoas e evita repetição artificial de palavras-chave, páginas em escala e alegações sem prova.
+- Fontes: CTB compilado (Planalto) e Resolução nº 1.031/2026 (gov.br). A confirmação de alcance/ranking depende de dados reais de Search Console, ainda indisponíveis nesta sessão.
+- Alteração aguardando CI/merge; nenhuma publicação de produção foi feita diretamente.

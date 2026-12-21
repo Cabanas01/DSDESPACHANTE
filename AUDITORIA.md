@@ -75,4 +75,4 @@ Revisão mobile-first: o hero anterior cortava o carro atrás do texto no celula
 ## Auditoria editorial — recurso de bafômetro (revisão, 2026-12-21)
 - CTB compilado: arts. 165, 165-A e 277; Resolução CONTRAN nº 1.031/2026 verificada em fonte oficial. O texto diferencia a condução sob influência da recusa, descreve o pré-teste como indicativo e deixa claro que ele, isoladamente, não fundamenta autuação.
 - A página manda conferir os documentos, órgão, fase e prazo; não oferece tese universal de nulidade nem garante êxito. Fonte vinculada: Ministério dos Transportes, Resolução 1.031/2026.
-- Typecheck, build e 26/26 testes concluídos. Ainda não publicada; medição de ranking depende do Search Console.
+- Typecheck, build e 26/26 testes concluídos. PR #14 integrado à main; a rota pública retornou HTTP 200 com os novos marcadores após a propagação. Medição de ranking depende de acesso ao Search Console.

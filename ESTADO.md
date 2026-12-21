@@ -116,4 +116,7 @@ Tentativas de login/push iniciadas pelo Git Credential Manager ficaram presas se
 A página de licenciamento explica o caráter anual do procedimento, a consulta de débitos e multas, a confirmação dos pagamentos antes do CRLV-e e direciona para o serviço oficial do Detran-SP. Não fixa preços ou prazos voláteis, nem promete emissão/liberação pela DS. Integrada na `main` pelo PR #7; rota pública verificada com HTTP 200 e conteúdo atualizado.
 
 ## Recurso de multas — 2026-12-21
-A página descreve a sequência de notificação, recurso à JARI e eventual recurso ao CETRAN, diferencia o órgão autuador e remete ao serviço oficial do Detran-SP. Inclui prazo de 30 dias para o CETRAN conforme a página oficial e evita promessa de cancelamento. Typecheck, build, testes e publicação pendentes nesta branch.
+A página descreve a sequência de notificação, recurso à JARI e eventual recurso ao CETRAN, diferencia o órgão autuador e remete ao serviço oficial do Detran-SP. Inclui prazo de 30 dias para o CETRAN conforme a página oficial e evita promessa de cancelamento. PR #8 integrado; a rota pública foi verificada com o texto novo e a fonte oficial.
+
+## Consulta de IPVA e débitos — 2026-12-21
+A página explica a consulta oficial de IPVA, multas, licenciamento e restrições no Detran-SP, inclusive o fluxo de acesso Gov.br para veículo registrado em CNPJ. Calendário e valores variáveis remetem à Secretaria da Fazenda; não foram inventados preços nem prazos. Validação e publicação pendentes nesta branch.

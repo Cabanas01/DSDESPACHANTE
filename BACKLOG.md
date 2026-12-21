@@ -79,4 +79,6 @@
 - [x] Expandir a orientação de licenciamento com requisitos atuais e fonte oficial do Detran-SP, sem fixar valores ou prometer liberação.
 - [x] Confirmar publicação da página de licenciamento após merge (HTTP 200; conteúdo e fonte oficial presentes). Acompanhar impressões/cliques pelo Search Console quando houver acesso.
 - [x] Atualizar a página de recursos com as fases JARI/CETRAN e fonte oficial do Detran-SP; validar prazos, órgãos e ausência de garantias.
-- [ ] Confirmar a publicação da atualização de recursos após merge e medir impressões/cliques pelo Search Console quando houver acesso.
+- [x] Confirmar a publicação da atualização de recursos após o PR #8 (texto JARI/CETRAN e link oficial visíveis no domínio). Medir impressões/cliques pelo Search Console quando houver acesso.
+- [x] Expandir a orientação de IPVA com consulta oficial de débitos/restrições, acesso Gov.br e referência a calendário variável; sem publicar valores ou datas não confirmados.
+- [ ] Confirmar a publicação da atualização de IPVA após merge e medir impressões/cliques pelo Search Console quando houver acesso.

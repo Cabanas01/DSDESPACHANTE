@@ -97,3 +97,9 @@ Alternativa verificada: a Vercel CLI local não possui sessão (`loggedIn: false
 A credencial Git local da conta incorreta `dinheirodegraca013-spec` foi removida de forma direcionada. O Git Credential Manager agora não lista contas GitHub; a próxima ação é concluir o login interativo de `Cabanas01` e então publicar a branch de prévia. O conector GitHub do Codex permanece indisponível nesta sessão (erro `Unknown tool`).
 
 Tentativas de login/push iniciadas pelo Git Credential Manager ficaram presas sem abrir interface de autenticação; os processos pendentes foram encerrados, sem alterar arquivos, commits, domínio, DNS ou produção. O login deve ser concluído em um terminal visível pelo usuário com `git credential-manager github login --username Cabanas01 --browser`.
+
+## Atualização SEO — 2026-12-21
+
+- Página `recurso-de-bafometro` revisada com base no CTB e na Resolução CONTRAN nº 1.031/2026, em vigor desde agosto de 2026; removida a referência à Resolução nº 432/2013 revogada.
+- Conteúdo explica o escopo da avaliação administrativa, documentos, enquadramento e prazos, sem garantir resultado. Nenhuma alteração foi feita em cursos, preços ou checkouts.
+- Implementação na branch `codex/seo-bafometro-atualizacao-contran`, commit `009f329`; integração em `main` pendente de PR e CI.

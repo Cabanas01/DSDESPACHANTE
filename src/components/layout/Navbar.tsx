@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, MessageCircle, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { WhatsAppLink } from "@/components/analytics/WhatsAppLink";
 import { LINKS } from "@/lib/constants";
 
 const items = [
@@ -67,10 +68,10 @@ export function Navbar() {
         <div className="hidden items-center gap-5 lg:gap-7 md:flex">
           {items.map((item) => <Link key={item.href} href={item.href} aria-current={isActive(item.href) ? "page" : undefined} className={`py-3 text-sm font-semibold underline-offset-8 hover:underline ${isActive(item.href) ? "underline decoration-2" : ""}`}>{item.label}</Link>)}
         </div>
-        <Button size="sm" asChild className="hidden min-h-11 bg-primary font-bold text-white hover:bg-primary/90 md:inline-flex"><Link href={LINKS.INSTITUTIONAL_WHATSAPP} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-1.5 size-4" />Fale no WhatsApp</Link></Button>
+        <Button size="sm" asChild className="hidden min-h-11 bg-primary font-bold text-white hover:bg-primary/90 md:inline-flex"><WhatsAppLink href={LINKS.INSTITUTIONAL_WHATSAPP} source="navbar_desktop"><MessageCircle className="mr-1.5 size-4" />Fale no WhatsApp</WhatsAppLink></Button>
         <button ref={menuButton} type="button" onClick={() => setIsMenuOpen((open) => !open)} className="rounded-md p-2 outline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary md:hidden" aria-expanded={isMenuOpen} aria-controls="mobile-navigation" aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}>{isMenuOpen ? <X className="size-7" /> : <Menu className="size-7" />}</button>
       </div>
-      {isMenuOpen && <div id="mobile-navigation" className="max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-t border-border bg-white px-4 py-5 text-foreground shadow-xl md:hidden"><div className="container mx-auto flex flex-col gap-1">{items.map((item) => <Link key={item.href} href={item.href} aria-current={isActive(item.href) ? "page" : undefined} onClick={closeMenu} className={`rounded-md px-3 py-3 text-base font-bold hover:bg-muted focus-visible:bg-muted focus-visible:outline-none ${isActive(item.href) ? "bg-muted text-primary" : ""}`}>{item.label}</Link>)}<Button asChild className="mt-3 min-h-11 shrink-0 bg-secondary font-bold text-secondary-foreground hover:bg-secondary/90"><Link href={LINKS.INSTITUTIONAL_WHATSAPP} target="_blank" rel="noopener noreferrer" onClick={closeMenu}><MessageCircle className="mr-2 size-5" />Falar com a DS</Link></Button></div></div>}
+      {isMenuOpen && <div id="mobile-navigation" className="max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-t border-border bg-white px-4 py-5 text-foreground shadow-xl md:hidden"><div className="container mx-auto flex flex-col gap-1">{items.map((item) => <Link key={item.href} href={item.href} aria-current={isActive(item.href) ? "page" : undefined} onClick={closeMenu} className={`rounded-md px-3 py-3 text-base font-bold hover:bg-muted focus-visible:bg-muted focus-visible:outline-none ${isActive(item.href) ? "bg-muted text-primary" : ""}`}>{item.label}</Link>)}<Button asChild className="mt-3 min-h-11 shrink-0 bg-secondary font-bold text-secondary-foreground hover:bg-secondary/90"><WhatsAppLink href={LINKS.INSTITUTIONAL_WHATSAPP} source="navbar_mobile" onClick={closeMenu}><MessageCircle className="mr-2 size-5" />Falar com a DS</WhatsAppLink></Button></div></div>}
     </nav>
   );
 }

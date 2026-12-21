@@ -86,6 +86,9 @@ test('páginas prioritárias de bafômetro e CNH têm conteúdo próprio e liga�
   const suspended = readService('cnh-suspensa');
   const revoked = readService('cassacao-cnh');
   assert.match(suspended, /<title>CNH suspensa: defesa administrativa no Guarujá \| DS Despachante<\/title>/);
+  assert.match(suspended, /data-limite indicada/);
+  assert.match(suspended, /apresentada por escrito/);
+  assert.match(suspended, /servicos\.sp\.gov\.br\/fcarta\/9D0B9FCE-574B-4D4E-A38C-EB1BA36C7087/);
   assert.match(revoked, /<title>Cassação da CNH: orientação no Guarujá \| DS Despachante<\/title>/);
   assert.notEqual(suspended, revoked);
 });

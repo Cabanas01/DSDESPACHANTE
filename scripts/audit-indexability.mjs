@@ -1,5 +1,9 @@
 const site = new URL("https://dsdespachanteguaruja.com.br");
 const timeoutMs = 15_000;
+const requiredContent = new Map([
+  ["/servicos/ipva-e-debitos", ["O acesso exige conta Gov.br.", "Secretaria da Fazenda de São Paulo"]],
+  ["/servicos/documentacao-e-crlv-e", ["documento digital de registro e licenciamento", "canais oficiais do Detran-SP ou da Senatran"]],
+]);
 
 function normalizeUrl(value) {
   const url = new URL(value);
@@ -54,6 +58,9 @@ async function checkWorker() {
       if (!canonical) reasons.push("canonical ausente");
       else if (!canonicalMatches) reasons.push(`canonical aponta para ${canonical}`);
       if (blockedByHeader || blockedByMeta) reasons.push("noindex detectado");
+      for (const marker of requiredContent.get(url.pathname) ?? []) {
+        if (!html.includes(marker)) reasons.push(`marcador de conteúdo esperado ausente: ${marker}`);
+      }
       if (reasons.length > 0) failures.push(`${url.pathname}: ${reasons.join("; ")}`);
     } catch (error) {
       failures.push(`${url.pathname}: ${error.message}`);

@@ -81,5 +81,6 @@
 - [x] Atualizar a página de recursos com as fases JARI/CETRAN e fonte oficial do Detran-SP; validar prazos, órgãos e ausência de garantias.
 - [x] Confirmar a publicação da atualização de recursos após o PR #8 (texto JARI/CETRAN e link oficial visíveis no domínio). Medir impressões/cliques pelo Search Console quando houver acesso.
 - [x] Expandir a orientação de IPVA com consulta oficial de débitos/restrições, acesso Gov.br e referência a calendário variável; sem publicar valores ou datas não confirmados.
-- [ ] Confirmar a publicação da atualização de IPVA após merge e medir impressões/cliques pelo Search Console quando houver acesso.
+- [x] Confirmar a publicação da atualização de IPVA após merge (texto Gov.br/CNPJ, orientação de calendário variável e fonte oficial visíveis). Medir impressões/cliques pelo Search Console quando houver acesso.
 - [x] Expandir orientação de CRLV-e com canais oficiais, condição de pagamento confirmado e links internos para serviços relacionados; validar texto compilado.
+- [x] Confirmar em produção a atualização de CRLV-e, fonte oficial e links relacionados após o PR #10.

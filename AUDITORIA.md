@@ -56,3 +56,9 @@ Revisão mobile-first: o hero anterior cortava o carro atrás do texto no celula
 - A página informa análise individual e não promete cancelamento, êxito ou prazo fixo. Conteúdo segue orientação Google de conteúdo útil para pessoas e evita repetição artificial de palavras-chave, páginas em escala e alegações sem prova.
 - Fontes: CTB compilado (Planalto) e Resolução nº 1.031/2026 (gov.br). A confirmação de alcance/ranking depende de dados reais de Search Console, ainda indisponíveis nesta sessão.
 - Alteração aguardando CI/merge; nenhuma publicação de produção foi feita diretamente.
+
+## Auditoria editorial — transferência veicular (2026-12-21)
+
+- Procedimento oficial do Detran-SP para transferir propriedade, atualizado em 24/11/2026, consultado em 21/12/2026: débitos/impedimentos, ATPV-e/CRV, laudo de vistoria, rotas digital e regular e acompanhamento.
+- Prazo legal: CTB, art. 233, para registro em 30 dias nas hipóteses do art. 123. A página ressalva que o interessado deve conferir datas e instruções do caso com o órgão responsável.
+- O texto não anuncia preço da DS, não afirma credenciamento ou prazo de atendimento da empresa, e não promete conclusão rápida. Dados de ranking permanecem sem medição do Search Console.

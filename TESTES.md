@@ -58,3 +58,5 @@ Revisão mobile-first: TypeScript, 16 testes e build de 35 páginas passaram. Pl
 
 
 | 2026-12-21 | Conteúdo recurso de bafômetro | `npm run typecheck`, `npm run build` e `node --test tests/*.test.mjs` aprovados; 22/22 testes. `git diff --check` sem erros. Teste confirma texto e link oficial da Resolução CONTRAN nº 1.031/2026. |
+
+| 2026-12-21 | Transferência veicular | `npm run typecheck`, `npm run build` e `node --test tests/*.test.mjs` aprovados; 23/23 testes. A rota renderizada tem requisitos TDV, referência ao art. 233 do CTB e link para o serviço oficial Detran-SP. `git diff --check` sem erros. |

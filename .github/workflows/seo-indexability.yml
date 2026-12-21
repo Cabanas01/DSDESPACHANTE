@@ -1,0 +1,21 @@
+name: SEO indexability audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 12 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+      - name: Check public sitemap pages
+        run: node scripts/audit-indexability.mjs
